@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# InterviewIQ – AI Mock Interview Platform
 
-## Getting Started
+InterviewIQ is an AI-powered mock interview platform that helps students and job seekers practice interview questions and improve their interview skills through AI-based evaluation and feedback.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- AI-generated interview questions
+- Multiple interview categories
+- Different difficulty levels
+- User answer submission
+- AI-powered answer evaluation
+- Individual question scores
+- Overall interview performance score
+- Detailed feedback and improvement suggestions
+- Sample improved answers
+- Interview history
+- Interview reports
+
+## Tech Stack
+
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- MongoDB
+- Mongoose
+- Google Gemini AI API
+- Node.js
+
+## Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/SHRUTIkrii/AI-Powered-Mock-Interview-Platform.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd InterviewIQ
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env.local` file in the root folder and add:
+
+   ```env
+   MONGODB_URI=your_mongodb_connection_string
+   GEMINI_API_KEY=your_gemini_api_key
+   JWT_SECRET=your_secret_key
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. Open in your browser:
+
+   http://localhost:3000
+
+## Project Structure
+
+```text
+InterviewIQ/
+├── app/
+│   ├── api/
+│   │   ├── auth/
+│   │   ├── interviews/
+│   │   ├── evaluate/
+│   │   └── generate-questions/
+│   ├── dashboard/
+│   ├── history/
+│   ├── practice/
+│   ├── login/
+│   ├── register/
+│   ├── globals.css
+│   ├── layout.js
+│   └── page.js
+├── lib/
+├── models/
+├── public/
+├── .gitignore
+├── package.json
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## AI Evaluation
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+InterviewIQ uses Google Gemini AI to evaluate submitted answers and provide:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Individual answer scores
+- Strengths
+- Areas for improvement
+- Sample improved answers
+- Communication tips
+- Overall performance feedback
 
-## Learn More
+## Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- User authentication
+- Personal interview progress tracking
+- More interview categories
+- Enhanced performance analytics
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Developed as an AI-powered interview practice project.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is created for educational purposes.
